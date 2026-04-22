@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Snake | Neural Interface</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="scanlines"></div>
+
+        <div id="startScreen" class="screen active">
+            <div class="ui-panel">
+                <div class="title-group">
+                    <h1 class="glitch-title" data-text="CYBER">CYBER</h1>
+                    <h1 class="glitch-title glitch-delay" data-text="SNAKE">SNAKE</h1>
+                </div>
+                <p class="subtitle">INITIALIZE NEURAL INTERFACE</p>
+                <button id="startBtn" class="neon-btn">INITIALIZE</button>
+            </div>
+        </div>
+
+        <div id="gameScreen" class="screen">
+            <div class="game-ui">
+                <div class="score-panel">
+                    <div class="stat">SCORE: <span id="score">000</span></div>
+                    <div class="stat">LEVEL: <span id="level">01</span></div>
+                </div>
+            </div>
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+        </div>
+
+        <div id="gameOverScreen" class="screen">
+            <div class="glass-panel">
+                <h2 class="glitch-title-sm">SYSTEM FAILURE</h2>
+                <p class="final-score-text">FINAL SCORE: <span id="finalScore">0</span></p>
+                <div class="btn-group">
+                    <button id="playAgainBtn" class="neon-btn">REINITIALIZE</button>
+                    <button id="leaderboardBtn" class="neon-btn secondary">LEADERBOARD</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="leaderboardScreen" class="screen">
+            <div class="glass-panel">
+                <h2 class="glitch-title-sm">CYBER ELITE</h2>
+                <div id="leaderboardList" class="leader-list">
+                    </div>
+                <button id="backToMenuBtn" class="neon-btn">RETURN TO MATRIX</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
